@@ -1,29 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Explore word frequency and classifiers in Oscar acceptance speeches."><title>Words &amp; Classifiers | And the Oscar Goes To...</title><link rel="stylesheet" href="styles.css"></head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Word frequency and logistic regression classifier analysis of Oscar acceptance speeches.">
+<title>Words &amp; Classifiers | And the Oscar Goes To...</title>
+<link rel="stylesheet" href="styles.css">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="header-inner"><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="data-methods.html">Data &amp; Methods</a><a href="sentiment.html">Sentiment</a><a href="classifiers.html" aria-current="page">Words &amp; Classifiers</a><a href="findings.html">Findings</a></nav><span class="header-tag">ENGL 30873-60</span></div></header>
+<header class="site-header">
+	<div class="header-inner">
+		<nav class="main-nav" aria-label="Main navigation">
+			<a href="index.html">Home</a>
+			<a href="data-methods.html">Data &amp; Methods</a>
+			<a href="sentiment.html">Sentiment</a>
+			<a href="classifiers.html" aria-current="page">Words &amp; Classifiers</a>
+			<a href="findings.html">Findings</a>
+		</nav>
+		<span class="header-tag">ENGL 30873-60</span>
+	</div>
+</header>
 <main id="main">
-<section class="page-hero"><div class="wrap page-hero-inner"><div><p class="eyebrow light"><span class="eyebrow-line"></span> 03 / THE LANGUAGE</p><h1>Words <em>&amp; Classifiers.</em></h1></div><p class="page-hero-description">The repeated words and language patterns that shape a speech.</p></div></section>
-<section class="page-content"><div class="wrap content-grid"><aside class="side-note"><span>✳</span> CAYMAN &amp; MARY FRANCES</aside><div class="content-main">
-<div class="content-block"><p class="eyebrow">THE APPROACH</p><h2>Patterns in <em>the words.</em></h2><p>Looking at frequently used words can help us see what appears across speeches and what differs between award categories. A classifier can also help us investigate whether language patterns are associated with a category or time period.</p><p>These methods reveal patterns in this collection, not inherent differences between people. We will consider speech length, common words, and historical context when interpreting them.</p></div>
-<div class="content-block"><p class="eyebrow">WORD FREQUENCY</p><h2>What words <em>stand out?</em></h2><p>The five most frequent words in speeches by male and female winners, across three eras. Counts are shown on the same scale; they are not adjusted for the number or length of speeches.</p>
-<div class="word-chart" aria-label="Top words by era and winner group">
-<div class="word-chart-heading"><div><p class="word-chart-kicker">THE WORDS ON STAGE</p><h3>Frequency, across time</h3></div><p>NUMBER OF OCCURRENCES <span>0 &mdash; 206</span></p></div>
-<div class="word-era"><h4><span>01</span> Pre-1970</h4><div class="word-groups">
-<div class="word-group"><h5>Male winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:46"></i></span><strong>46</strong></li><li><span>ladies</span><span class="word-bar"><i style="--count:8"></i></span><strong>8</strong></li><li><span>good</span><span class="word-bar"><i style="--count:8"></i></span><strong>8</strong></li><li><span>people</span><span class="word-bar"><i style="--count:8"></i></span><strong>8</strong></li><li><span>members</span><span class="word-bar"><i style="--count:7"></i></span><strong>7</strong></li></ul></div>
-<div class="word-group female"><h5>Female winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:37"></i></span><strong>37</strong></li><li><span>great</span><span class="word-bar"><i style="--count:10"></i></span><strong>10</strong></li><li><span>tonight</span><span class="word-bar"><i style="--count:9"></i></span><strong>9</strong></li><li><span>happy</span><span class="word-bar"><i style="--count:7"></i></span><strong>7</strong></li><li><span>award</span><span class="word-bar"><i style="--count:6"></i></span><strong>6</strong></li></ul></div>
-</div></div>
-<div class="word-era"><h4><span>02</span> 1970&ndash;2000</h4><div class="word-groups">
-<div class="word-group"><h5>Male winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:108"></i></span><strong>108</strong></li><li><span>film</span><span class="word-bar"><i style="--count:23"></i></span><strong>23</strong></li><li><span>great</span><span class="word-bar"><i style="--count:23"></i></span><strong>23</strong></li><li><span>people</span><span class="word-bar"><i style="--count:22"></i></span><strong>22</strong></li><li><span>academy</span><span class="word-bar"><i style="--count:20"></i></span><strong>20</strong></li></ul></div>
-<div class="word-group female"><h5>Female winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:123"></i></span><strong>123</strong></li><li><span>work</span><span class="word-bar"><i style="--count:20"></i></span><strong>20</strong></li><li><span>movie</span><span class="word-bar"><i style="--count:18"></i></span><strong>18</strong></li><li><span>love</span><span class="word-bar"><i style="--count:17"></i></span><strong>17</strong></li><li><span>academy</span><span class="word-bar"><i style="--count:16"></i></span><strong>16</strong></li></ul></div>
-</div></div>
-<div class="word-era"><h4><span>03</span> Post-2000</h4><div class="word-groups">
-<div class="word-group"><h5>Male winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:145"></i></span><strong>145</strong></li><li><span>love</span><span class="word-bar"><i style="--count:42"></i></span><strong>42</strong></li><li><span>people</span><span class="word-bar"><i style="--count:31"></i></span><strong>31</strong></li><li><span>life</span><span class="word-bar"><i style="--count:20"></i></span><strong>20</strong></li><li><span>great</span><span class="word-bar"><i style="--count:19"></i></span><strong>19</strong></li></ul></div>
-<div class="word-group female"><h5>Female winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:206"></i></span><strong>206</strong></li><li><span>love</span><span class="word-bar"><i style="--count:41"></i></span><strong>41</strong></li><li><span>film</span><span class="word-bar"><i style="--count:25"></i></span><strong>25</strong></li><li><span>people</span><span class="word-bar"><i style="--count:22"></i></span><strong>22</strong></li><li><span>incredible</span><span class="word-bar"><i style="--count:21"></i></span><strong>21</strong></li></ul></div>
-</div></div></div></div>
-<div class="content-block"><p class="eyebrow">CLASSIFICATION</p><h2>Can language patterns <em>tell groups apart?</em></h2><p>We are interested in testing whether a classifier can distinguish speeches by award category or time period using their words. The chosen model, features, evaluation approach, and results will be shared here.</p><div class="placeholder"><div class="placeholder-inner"><span class="placeholder-icon" aria-hidden="true">↗</span><h3>Classifier results coming soon</h3><p>Results will be added after the model has been trained and evaluated.</p></div></div><div class="note-box"><p><strong>Interpreting the model:</strong> A classifier's output reflects its training data and chosen labels. It should not be used to infer a person's gender identity.</p></div></div>
-</div></div></section><div class="next-page"><div class="wrap"><a href="findings.html"><span><small>NEXT UP / 04</small><strong>Findings &amp; Discussion</strong></span><span aria-hidden="true">↗</span></a></div></div>
-</main><footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="index.html">AND THE OSCAR GOES TO<span>...</span></a><p>An Academy Awards speech analysis project.</p></div><div class="footer-right"><a href="index.html">Back to home ↗</a></div></div><div class="wrap footer-bottom"><span>AN ACADEMY AWARDS SPEECH STUDY</span><span>BY MIA, JACOB, CAYMAN &amp; MARY FRANCES</span></div></footer>
-</body></html>
+	<section class="page-hero">
+		<div class="wrap page-hero-inner">
+			<div><p class="eyebrow light"><span class="eyebrow-line"></span> 03 / THE LANGUAGE</p><h1>Words <em>&amp; Classifiers.</em></h1></div>
+			<p class="page-hero-description">The repeated words and language patterns that shape a speech.</p>
+		</div>
+	</section>
+	<section class="page-content">
+		<div class="wrap content-grid">
+			<aside class="side-note"><span>✳</span> CAYMAN &amp; MARY FRANCES</aside>
+			<div class="content-main">
+				<div class="content-block">
+					<p class="eyebrow">THE APPROACH</p>
+					<h2>Patterns in <em>the words.</em></h2>
+					<p>Looking at frequently used words can help us see what appears across speeches and what differs between award categories. A classifier can also help us investigate whether language patterns are associated with a category or time period.</p>
+					<p>These methods reveal patterns in this collection, not inherent differences between people. We consider speech length, common words, and historical context when interpreting them.</p>
+				</div>
+
+				<div class="content-block">
+					<p class="eyebrow">CLASSIFIERS</p>
+					<h2>Which words are <em>associated with each group?</em></h2>
+					<p>To compare the language of male and female award acceptance speeches at the Oscars, our team used a classifier to discover the top words associated with each group. The model was provided with 70% of the 134 speeches, each labeled with the gender of the award winner. We trained a logistic regression model using scikit-learn on these speeches so it could assign a weight to each word. The output shows the strongest associations between words and male or female acceptance speeches.</p>
+					<figure class="analysis-figure">
+						<div class="analysis-figure-top"><span>WORD CLASSIFIER</span><span>TOP 10 ASSOCIATIONS PER GROUP</span></div>
+						<img src="assets/classifiers/classifier-word-associations.png" alt="Horizontal bar chart of logistic regression word associations. Positive blue bars on the right are associated with male winners, and negative salmon bars on the left are associated with female winners.">
+						<figcaption>Classifier weights farther from zero show stronger associations. Female-associated words extend left; male-associated words extend right.</figcaption>
+					</figure>
+					<p>From this output, the chart above was generated using Matplotlib. It represents the ten words most strongly associated with each gender's acceptance speeches across every time period. The salmon bars on the left represent female winners, and the blue bars on the right represent male winners. The y-axis lists the twenty words with the strongest associations for each group, and the x-axis shows classifier weight. A value of zero is the weakest association. The negative numbers for female associations are used to show the comparison between male and female winners; the negative sign does not make an association weaker than a male winner's positive association. The strongest association overall was between “wife” and male acceptance speeches, while “character” was the top word associated with female speeches.</p>
+					<p>These results raise interesting questions about the tones of the two groups' acceptance speeches. “Wife,” along with “miss,” is strongly associated with male winners, which may suggest that men mentioned their partners more often than women did; neither “husband” nor another word relating to a male partner appeared among the female top words. Words associated with female winners, including “character,” “industry,” and “women,” point toward speeches focused on roles, characters, and careers.</p>
+					<p>Some strongly associated words have less clear meanings, such as “peter,” “ve,” and “mr.” The classifier was created without removing stop words or expanding contractions, so a few stop words appear in the chart. “Mr” could point to more formal language being used by men, but further data would be needed to support that conclusion. “Peter” is strongly associated with female speeches; it could refer to a spouse, director, or fellow actor, but the reason for the association is unclear. Its strength suggests it appears more distinctively in the female speeches than in the male speeches in this dataset.</p>
+					<div class="note-box"><p><strong>Interpreting the model:</strong> These are associations learned from this dataset and its labels; they do not establish why a word was used or describe every winner in a group.</p></div>
+				</div>
+
+				<div class="content-block">
+					<p class="eyebrow">WORD FREQUENCY</p>
+					<h2>What words <em>stand out?</em></h2>
+					<p>Below are the most frequent words used in speeches by male and female winners, grouped by decade. We count each word every time it appears in an acceptance speech, without adjusting for speech length or the number of speeches.</p>
+					<div class="word-chart" aria-label="Top words by era and winner group">
+						<div class="word-chart-heading"><div><p class="word-chart-kicker">THE WORDS ON STAGE</p><h3>Frequency, across time</h3></div><p>NUMBER OF OCCURRENCES <span>0 &mdash; 206</span></p></div>
+						<div class="word-era">
+							<h4><span>01</span> Pre-1970</h4>
+							<div class="word-groups">
+								<div class="word-group"><h5>Male winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:46"></i></span><strong>46</strong></li><li><span>ladies</span><span class="word-bar"><i style="--count:8"></i></span><strong>8</strong></li><li><span>good</span><span class="word-bar"><i style="--count:8"></i></span><strong>8</strong></li><li><span>people</span><span class="word-bar"><i style="--count:8"></i></span><strong>8</strong></li><li><span>members</span><span class="word-bar"><i style="--count:7"></i></span><strong>7</strong></li></ul></div>
+								<div class="word-group female"><h5>Female winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:37"></i></span><strong>37</strong></li><li><span>great</span><span class="word-bar"><i style="--count:10"></i></span><strong>10</strong></li><li><span>tonight</span><span class="word-bar"><i style="--count:9"></i></span><strong>9</strong></li><li><span>happy</span><span class="word-bar"><i style="--count:7"></i></span><strong>7</strong></li><li><span>award</span><span class="word-bar"><i style="--count:6"></i></span><strong>6</strong></li></ul></div>
+							</div>
+						</div>
+						<div class="word-era">
+							<h4><span>02</span> 1970&ndash;2000</h4>
+							<div class="word-groups">
+								<div class="word-group"><h5>Male winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:108"></i></span><strong>108</strong></li><li><span>film</span><span class="word-bar"><i style="--count:23"></i></span><strong>23</strong></li><li><span>great</span><span class="word-bar"><i style="--count:23"></i></span><strong>23</strong></li><li><span>people</span><span class="word-bar"><i style="--count:22"></i></span><strong>22</strong></li><li><span>academy</span><span class="word-bar"><i style="--count:20"></i></span><strong>20</strong></li></ul></div>
+								<div class="word-group female"><h5>Female winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:123"></i></span><strong>123</strong></li><li><span>work</span><span class="word-bar"><i style="--count:20"></i></span><strong>20</strong></li><li><span>movie</span><span class="word-bar"><i style="--count:18"></i></span><strong>18</strong></li><li><span>love</span><span class="word-bar"><i style="--count:17"></i></span><strong>17</strong></li><li><span>academy</span><span class="word-bar"><i style="--count:16"></i></span><strong>16</strong></li></ul></div>
+							</div>
+						</div>
+						<div class="word-era">
+							<h4><span>03</span> Post-2000</h4>
+							<div class="word-groups">
+								<div class="word-group"><h5>Male winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:145"></i></span><strong>145</strong></li><li><span>love</span><span class="word-bar"><i style="--count:42"></i></span><strong>42</strong></li><li><span>people</span><span class="word-bar"><i style="--count:31"></i></span><strong>31</strong></li><li><span>life</span><span class="word-bar"><i style="--count:20"></i></span><strong>20</strong></li><li><span>great</span><span class="word-bar"><i style="--count:19"></i></span><strong>19</strong></li></ul></div>
+								<div class="word-group female"><h5>Female winners</h5><ul><li><span>thank</span><span class="word-bar"><i style="--count:206"></i></span><strong>206</strong></li><li><span>love</span><span class="word-bar"><i style="--count:41"></i></span><strong>41</strong></li><li><span>film</span><span class="word-bar"><i style="--count:25"></i></span><strong>25</strong></li><li><span>people</span><span class="word-bar"><i style="--count:22"></i></span><strong>22</strong></li><li><span>incredible</span><span class="word-bar"><i style="--count:21"></i></span><strong>21</strong></li></ul></div>
+							</div>
+						</div>
+					</div>
+					<p>To prepare this data, we cleaned the speeches by expanding contractions and defining stop words. Expanding contractions prevented forms such as “ve” and “re” from appearing as top words. Scikit-learn's built-in English stop-word list removed common words, and after the first run we added terms to a custom list based on the output. The final custom stop-word list was: “mr,” “miss,” “mrs,” “ve,” “got,” “going,” “say,” “want,” “really,” “just,” “like,” “because,” “when,” and “know.” This produced the clearest results for the final list of top words.</p>
+					<p>After re-vectorizing the cleaned text, we split the speeches into three time periods: Pre-1970, 1970–2000, and Post-2000. We chose these periods to provide variety in speech tone and length, and to allow broad social changes to be reflected in the speeches. The periods contain different numbers of speeches: 34 in Pre-1970, 53 in 1970–2000, and 47 in Post-2000. Because the group sizes differ, a word may appear more often in one period simply because that period contains more speeches.</p>
+					<p>“Thank” was counted the most times by far. “You” was removed by scikit-learn's built-in stop-word list, so it does not appear in the results. The data also points to a shift from more professional, formal language toward more personal language in the Post-2000 period. Pre-1970 top words for both female and male winners included terms such as “members,” “great,” and “ladies.” In the Post-2000 period, “love” was the second most-used word for both groups, while “life” and “people” also appeared among the top five words.</p>
+					<p>This increase in emotional language may point to a broader societal shift or a change in the Oscars. The Pre-1970 frequencies suggest more formal, standardized speeches, a pattern also supported by close reading of some speeches from that period. Over time, winners of both groups appear more comfortable expressing emotion in their acceptance speeches.</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	<div class="next-page"><div class="wrap"><a href="findings.html"><span><small>NEXT UP / 04</small><strong>Findings &amp; Discussion</strong></span><span aria-hidden="true">↗</span></a></div></div>
+</main>
+<footer class="site-footer">
+	<div class="wrap footer-inner"><div><a class="footer-brand" href="index.html">AND THE OSCAR GOES TO<span>...</span></a><p>An Academy Awards speech analysis project.</p></div><div class="footer-right"><a href="index.html">Back to home ↗</a></div></div>
+	<div class="wrap footer-bottom"><span>AN ACADEMY AWARDS SPEECH STUDY</span><span>BY MIA, JACOB, CAYMAN &amp; MARY FRANCES</span></div>
+</footer>
+</body>
+</html>
