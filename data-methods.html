@@ -39,7 +39,7 @@
 					<p class="eyebrow">INTRODUCTION</p>
 					<h2>The speeches <em>behind the study.</em></h2>
 					<p>Our text analysis revolves around award speeches, specifically acceptance speeches given at the Oscars after the award for Best Leading Actor or Best Leading Actress. The speeches were collected from a database on the Oscars website. The website contained a catalog of each year, dating back to 1939, the 12th Academy Awards, and transcripts through 2024, the 97th Academy Awards.</p>
-					<p>The database was missing some years (1940, 1943–1945, and 1948), although the awards were given out during those years. The only year the Academy Awards did not take place was 1933, due to a change in the eligibility window for award nominations. To keep the formatting consistent, we decided as a group to omit transcripts for years that were not found on the website. This ensured that all the speeches came from the official Oscars website and were recorded accurately.</p>
+					<p>The database was missing some years (1940, 1943–1945, and 1948), although the awards were given out during those years. The only year the Academy Awards did not take place was 1933, due to a change in the eligibility window for award nominations. To keep the formatting consistent, we decided as a group to omit transcripts for years that were not found on the website. This kept the collection based on a single official source, though extracted data can still contain errors.</p>
 					<div class="source-list">
 						<a class="source-link" href="https://aaspeechesdb.oscars.org/results.aspx?QB5=AND&amp;QF5=transcript%20%7c%20acceptorlink%20%7c%20ed%20note%20%7c%20name%20%7c%20film%20title%20%7c%20song%20title%20%7c%20category%20index%20%7c%20acceptor%20statement%20%7c%20category%20exact%20%7c%20name%20authority%20%7c%20winner%20statement%20%7c%20year%20term&amp;QI5=&amp;QB1=AND&amp;QF1=name%20%7c%20winner%20statement%20%7c%20name%20authority&amp;QI1=&amp;QB2=AND&amp;QF2=film%20title&amp;QI2=&amp;QB3=AND&amp;QF3=category%20index&amp;QI3=%3d%22Actor%20Leading%20Role%22%20%2f%20%3d%22Actress%20Leading%20Role%22&amp;QB0=AND&amp;QF0=year%20term&amp;QI0=&amp;QF6=video%20link&amp;AC=QBE_QUERY&amp;TN=aatrans&amp;RF=WebReportList&amp;DF=WebReportOscars&amp;MR=0&amp;BU=https%3a%2f%2faaspeechesdb.oscars.org%2f&amp;">
 							<span>Academy Awards Acceptance Speech Database<small>Source transcripts from the Academy</small></span><span aria-hidden="true">↗</span>
@@ -102,6 +102,23 @@
 					</div>
 
 					<p>After removing the 26 speeches, our group collected 134 speeches, both male and female, which we were able to use in our coding. The dataset our group created with the remaining speeches was able to be used to identify common words, phrases, or sentiments across the speeches over the decades. The CSV file of speeches was then uploaded into Google Colab and used to analyze sentiment over time, between both male and female speeches. Additionally, the file was used to identify common words, classifiers, from the speeches.</p>
+				</div>
+
+				<div class="content-block">
+					<p class="eyebrow">AI METHODOLOGY</p>
+					<h2>How we used <em>AI tools.</em></h2>
+					<p>Our team used AI tools to assist with data collection, organization, coding, visualizations, and website development. We began with transcripts from the Academy's speech database and used ChatGPT to help extract information into our shared spreadsheet and sort winners by gender. We spot-checked the gender classifications and found the checked entries accurate; this was not a verification of every entry.</p>
+					<p>We also used Claude to review the dataset early in the process, where it spotted some errors, and to help organize the spreadsheet. For example, Claude helped narrow displayed rows to the data points we were examining, making the material easier to navigate. The group then used the compiled dataset in Google Colab for the analysis.</p>
+					<p>AI assistance also supported our code and visualizations, including troubleshooting coding errors and working with graphs. We used an accept-and-run workflow for suggested code. For the website, we combined skills from another class with an AI assistant to polish the code and visuals in Visual Studio Code, using GitHub for the project. These tools assisted the team; their output still requires human review, especially because generated code or extracted information can contain mistakes.</p>
+				</div>
+
+				<div class="content-block">
+					<p class="eyebrow">LIMITATIONS</p>
+					<h2>What the analysis <em>cannot tell us.</em></h2>
+					<p>Our dataset includes 134 speeches after we excluded 26 award records where the winner was not present to give the acceptance speech. This makes the comparison more focused on the winners' own words, but it also means that the sample does not represent every winning speech or every award year. Some transcripts were unavailable in the source database, and exclusions and missing records may affect which periods or perspectives are represented. The excluded winners and available acceptance details are listed in the table above.</p>
+					<p>Our comparisons use the Best Actor and Best Actress categories as the available groups; those labels are not a complete measure of gender identity. The number and length of speeches differ across periods, and raw word counts are not adjusted for either. More frequent words in one period may therefore reflect a larger or longer set of speeches rather than a change in how often a word was used relative to the amount of text.</p>
+					<p>Automated tools have limits as well. VADER estimates sentiment from words and may miss context, humor, sarcasm, or the purpose behind a serious topic. Classifier weights show associations within the training data, not why a word was used or inherent differences between people. AI-assisted extraction and code can also introduce errors; our spot checks did not verify every record or result.</p>
+					<p>Changes in speech length and sentiment over time do not on their own establish what caused them. Televised ceremonies are one possible context for interpreting these changes, but a separate comparison of speeches from before and after television would be needed to examine that question directly.</p>
 				</div>
 
 				<div class="content-block">
