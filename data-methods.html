@@ -1,16 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="The sources and planned methods behind And the Oscar Goes To."><title>Data &amp; Methods | And the Oscar Goes To...</title><link rel="stylesheet" href="styles.css"></head>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The sources, research question, and methods behind our Oscar acceptance speech analysis.">
+<title>Data &amp; Methods | And the Oscar Goes To...</title>
+<link rel="stylesheet" href="styles.css">
+</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="header-inner"><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="data-methods.html" aria-current="page">Data &amp; Methods</a><a href="sentiment.html">Sentiment</a><a href="classifiers.html">Words &amp; Classifiers</a><a href="findings.html">Findings</a></nav><span class="header-tag">ENGL 30873-60</span></div></header>
+<header class="site-header">
+	<div class="header-inner">
+		<nav class="main-nav" aria-label="Main navigation">
+			<a href="index.html">Home</a>
+			<a href="data-methods.html" aria-current="page">Data &amp; Methods</a>
+			<a href="sentiment.html">Sentiment</a>
+			<a href="classifiers.html">Words &amp; Classifiers</a>
+			<a href="findings.html">Findings</a>
+		</nav>
+		<span class="header-tag">ENGL 30873-60</span>
+	</div>
+</header>
 <main id="main">
-<section class="page-hero"><div class="wrap page-hero-inner"><div><p class="eyebrow light"><span class="eyebrow-line"></span> 01 / THE FOUNDATION</p><h1>Data <em>&amp; Methods.</em></h1></div><p class="page-hero-description">A look at the speeches, sources, and process behind the project.</p></div></section>
-<section class="page-content"><div class="wrap content-grid"><aside class="side-note"><span>✳</span> THE RESEARCH PROCESS</aside><div class="content-main">
-<div class="content-block"><p class="eyebrow">STARTING WITH THE SOURCE</p><h2>The speeches <em>behind the study.</em></h2><p>Our project focuses on acceptance speeches by winners in the Academy Awards' leading actor and leading actress categories. The Academy's speech database is the source for the transcripts, and our shared spreadsheet helps us organize the collection.</p><div class="source-list"><a class="source-link" href="https://aaspeechesdb.oscars.org/results.aspx?QB5=AND&amp;QF5=transcript%20%7c%20acceptorlink%20%7c%20ed%20note%20%7c%20name%20%7c%20film%20title%20%7c%20song%20title%20%7c%20category%20index%20%7c%20acceptor%20statement%20%7c%20category%20exact%20%7c%20name%20authority%20%7c%20winner%20statement%20%7c%20year%20term&amp;QI5=&amp;QB1=AND&amp;QF1=name%20%7c%20winner%20statement%20%7c%20name%20authority&amp;QI1=&amp;QB2=AND&amp;QF2=film%20title&amp;QI2=&amp;QB3=AND&amp;QF3=category%20index&amp;QI3=%3d%22Actor%20Leading%20Role%22%20%2f%20%3d%22Actress%20Leading%20Role%22&amp;QB0=AND&amp;QF0=year%20term&amp;QI0=&amp;QF6=video%20link&amp;AC=QBE_QUERY&amp;TN=aatrans&amp;RF=WebReportList&amp;DF=WebReportOscars&amp;MR=0&amp;BU=https%3a%2f%2faaspeechesdb.oscars.org%2f&amp;"><span>Academy Awards Acceptance Speech Database<small>Source transcripts from the Academy</small></span><span aria-hidden="true">↗</span></a><a class="source-link" href="https://docs.google.com/spreadsheets/d/1C3I_q1DBwlPZJ7hxPyg4sX0qJNRESB0EtFbfyWrCWPY/edit?gid=1630463765#gid=1630463765"><span>Master Speech Spreadsheet<small>Our shared collection and working dataset</small></span><span aria-hidden="true">↗</span></a></div></div>
-<div class="content-block"><p class="eyebrow">FROM TRANSCRIPT TO TEXT</p><h2>Our planned <em>process.</em></h2><p>Before comparing speeches, we need to make sure we're analyzing what the winners actually said, rather than surrounding page content or editorial notes.</p><div class="steps"><div class="step"><span class="step-number">01 / COLLECT</span><h3>Gather speeches</h3><p>Record the speech text alongside details such as winner, year, and award category.</p></div><div class="step"><span class="step-number">02 / PREPARE</span><h3>Clean the text</h3><p>Separate spoken words from metadata and notes, and check transcripts for consistency.</p></div><div class="step"><span class="step-number">03 / EXPLORE</span><h3>Analyze patterns</h3><p>Compare sentiment and word use by category, and investigate changes over time.</p></div></div></div>
-<div class="content-block"><p class="eyebrow">IMPORTANT CONTEXT</p><h2>Reading the results <em>carefully.</em></h2><p>The award categories are used as the available groups for comparison; they are not a complete measure of anyone's gender identity. Historical language, speech length, missing transcripts, and changes in awards culture may also affect the patterns we find.</p><div class="note-box"><p><strong>In progress:</strong> The final date range, number of speeches, cleaning decisions, and analytical tools will be documented here once the dataset and methods are finalized.</p></div></div>
-</div></div></section>
-<div class="next-page"><div class="wrap"><a href="sentiment.html"><span><small>NEXT UP / 02</small><strong>Sentiment Analysis</strong></span><span aria-hidden="true">↗</span></a></div></div>
-</main><footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="index.html">AND THE OSCAR GOES TO<span>...</span></a><p>An Academy Awards speech analysis project.</p></div><div class="footer-right"><a href="index.html">Back to home ↗</a></div></div><div class="wrap footer-bottom"><span>AN ACADEMY AWARDS SPEECH STUDY</span><span>BY MIA, JACOB, CAYMAN &amp; MARY FRANCES</span></div></footer>
-</body></html>
+	<section class="page-hero">
+		<div class="wrap page-hero-inner">
+			<div>
+				<p class="eyebrow light"><span class="eyebrow-line"></span> 01 / THE FOUNDATION</p>
+				<h1>Data <em>&amp; Methods.</em></h1>
+			</div>
+			<p class="page-hero-description">A look at the speeches, sources, and process behind the project.</p>
+		</div>
+	</section>
+	<section class="page-content">
+		<div class="wrap content-grid">
+			<aside class="side-note"><span>✳</span> THE RESEARCH PROCESS</aside>
+			<div class="content-main">
+				<div class="content-block">
+					<p class="eyebrow">INTRODUCTION</p>
+					<h2>The speeches <em>behind the study.</em></h2>
+					<p>Our text analysis revolves around award speeches, specifically acceptance speeches given at the Oscars after the award for Best Leading Actor or Best Leading Actress. The speeches were collected from a database on the Oscars website. The website contained a catalog of each year, dating back to 1939, the 12th Academy Awards, and transcripts through 2024, the 97th Academy Awards.</p>
+					<p>The database was missing some years (1940, 1943–1945, and 1948), although the awards were given out during those years. The only year the Academy Awards did not take place was 1933, due to a change in the eligibility window for award nominations. To keep the formatting consistent, we decided as a group to omit transcripts for years that were not found on the website. This ensured that all the speeches came from the official Oscars website and were recorded accurately.</p>
+					<div class="source-list">
+						<a class="source-link" href="https://aaspeechesdb.oscars.org/results.aspx?QB5=AND&amp;QF5=transcript%20%7c%20acceptorlink%20%7c%20ed%20note%20%7c%20name%20%7c%20film%20title%20%7c%20song%20title%20%7c%20category%20index%20%7c%20acceptor%20statement%20%7c%20category%20exact%20%7c%20name%20authority%20%7c%20winner%20statement%20%7c%20year%20term&amp;QI5=&amp;QB1=AND&amp;QF1=name%20%7c%20winner%20statement%20%7c%20name%20authority&amp;QI1=&amp;QB2=AND&amp;QF2=film%20title&amp;QI2=&amp;QB3=AND&amp;QF3=category%20index&amp;QI3=%3d%22Actor%20Leading%20Role%22%20%2f%20%3d%22Actress%20Leading%20Role%22&amp;QB0=AND&amp;QF0=year%20term&amp;QI0=&amp;QF6=video%20link&amp;AC=QBE_QUERY&amp;TN=aatrans&amp;RF=WebReportList&amp;DF=WebReportOscars&amp;MR=0&amp;BU=https%3a%2f%2faaspeechesdb.oscars.org%2f&amp;">
+							<span>Academy Awards Acceptance Speech Database<small>Source transcripts from the Academy</small></span><span aria-hidden="true">↗</span>
+						</a>
+						<a class="source-link" href="https://docs.google.com/spreadsheets/d/1C3I_q1DBwlPZJ7hxPyg4sX0qJNRESB0EtFbfyWrCWPY/edit?gid=1630463765#gid=1630463765">
+							<span>Master Speech Spreadsheet<small>Our shared collection and working dataset</small></span><span aria-hidden="true">↗</span>
+						</a>
+					</div>
+				</div>
+
+				<div class="content-block">
+					<p class="eyebrow">OUR RESEARCH QUESTION</p>
+					<h2>What are we <em>arguing?</em></h2>
+					<p>The overall goal of this project is to analyze the text of speeches over time, from both male and female winners, to understand how sentiment changes. Our central research question is: “How have Oscar award acceptance speeches evolved over time in relation to gender, time period, and other factors?”</p>
+					<p>We hoped to identify definitive differences between speeches by male and female winners. We also wanted to find similarities in the common words, phrases, and sentiments used across nearly a century of speeches, and to understand how sentiment may have shifted over time.</p>
+				</div>
+
+				<div class="content-block">
+					<p class="eyebrow">METHODOLOGY</p>
+					<h2>From transcript <em>to dataset.</em></h2>
+					<p>Our group worked together to gather transcripts from the Oscars website and place them in one organized shared Google Sheet. With assistance from Claude, we created a sheet organized into columns for Year, Actor/Actress, Gender, Film Title, Full Speech, and Academy Record Lookup.</p>
+					<p>The website held a total of 160 speeches that we planned to collect and organize before coding. To make data collection faster, we divided the speeches among the four group members, with each person collecting about 40 speeches.</p>
+					<p>During collection, we found cases where an actor or actress was not present at the awards ceremony and someone else accepted the award and gave a speech on their behalf. We decided not to include these speeches because they would not reflect the sentiment of the award winner, and the person speaking could be a different gender from the winner, affecting our male/female comparisons. We removed 26 award winners for this reason. The table lists the winners, award years, and the people who accepted on their behalf.</p>
+
+					<div class="excluded-table-wrap">
+						<table class="excluded-table">
+							<caption>Twenty-six award winners excluded because someone else accepted the award</caption>
+							<thead>
+								<tr><th scope="col">Name</th><th scope="col">Year</th><th scope="col">Accepted by instead</th></tr>
+							</thead>
+							<tbody>
+								<tr><td>Fredric March</td><td>1946</td><td>Cathy O’Donnell</td></tr>
+								<tr><td>José Ferrer</td><td>1950</td><td>Open Audio Circuit</td></tr>
+								<tr><td>Vivien Leigh</td><td>1951</td><td>Greer Garson</td></tr>
+								<tr><td>Gary Cooper</td><td>1952</td><td>John Wayne</td></tr>
+								<tr><td>Anna Magnani</td><td>1955</td><td>Marisa Pavan</td></tr>
+								<tr><td>Ingrid Bergman</td><td>1956</td><td>Cary Grant</td></tr>
+								<tr><td>Alec Guinness</td><td>1957</td><td>Jean Simmons</td></tr>
+								<tr><td>Sophia Loren</td><td>1961</td><td>Greer Garson</td></tr>
+								<tr><td>Anne Bancroft</td><td>1962</td><td>Joan Crawford</td></tr>
+								<tr><td>Patricia Neal</td><td>1963</td><td>Annabella</td></tr>
+								<tr><td>Paul Scofield</td><td>1966</td><td>Wendy Hiller</td></tr>
+								<tr><td>Elizabeth Taylor</td><td>1966</td><td>Anne Bancroft</td></tr>
+								<tr><td>Katharine Hepburn</td><td>1967</td><td>George Cukor</td></tr>
+								<tr><td>Cliff Robertson</td><td>1968</td><td>Frank Sinatra</td></tr>
+								<tr><td>Katharine Hepburn</td><td>1968</td><td>Anthony Harvey</td></tr>
+								<tr><td>Maggie Smith</td><td>1969</td><td>Alice Ghostley</td></tr>
+								<tr><td>George C. Scott</td><td>1970</td><td>Frank McCarthy</td></tr>
+								<tr><td>Glenda Jackson</td><td>1970</td><td>Juliet Mills</td></tr>
+								<tr><td>Marlon Brando</td><td>1972</td><td>Refused by Sacheen Littlefeather (aka Marie Cruz)</td></tr>
+								<tr><td>Glenda Jackson</td><td>1973</td><td>Melvin Frank</td></tr>
+								<tr><td>Ellen Burstyn</td><td>1974</td><td>Martin Scorsese</td></tr>
+								<tr><td>Peter Finch</td><td>1976</td><td>Paddy Chayefsky &amp; Mrs. Eletha Finch</td></tr>
+								<tr><td>Henry Fonda</td><td>1981</td><td>Jane Fonda</td></tr>
+								<tr><td>Katharine Hepburn</td><td>1981</td><td>Presenter</td></tr>
+								<tr><td>Paul Newman</td><td>1986</td><td>Robert E. Wise</td></tr>
+								<tr><td>Anthony Hopkins</td><td>2020</td><td>Presenter</td></tr>
+							</tbody>
+						</table>
+					</div>
+
+					<p>After removing the 26 speeches, our group collected 134 speeches, both male and female, which we were able to use in our coding. The dataset our group created with the remaining speeches was able to be used to identify common words, phrases, or sentiments across the speeches over the decades. The CSV file of speeches was then uploaded into Google Colab and used to analyze sentiment over time, between both male and female speeches. Additionally, the file was used to identify common words, classifiers, from the speeches.</p>
+				</div>
+
+				<div class="content-block">
+					<p class="eyebrow">ANALYSIS &amp; CONTEXT</p>
+					<h2>Reading the results <em>carefully.</em></h2>
+					<div class="steps">
+						<div class="step"><span class="step-number">01 / COLLECT</span><h3>Gather speeches</h3><p>Collect and organize the official transcripts and their award details in a shared spreadsheet.</p></div>
+						<div class="step"><span class="step-number">02 / PREPARE</span><h3>Build the dataset</h3><p>Exclude speeches delivered by someone other than the award winner, then prepare the remaining 134 transcripts for coding.</p></div>
+						<div class="step"><span class="step-number">03 / ANALYZE</span><h3>Explore patterns</h3><p>Use Google Colab to examine sentiment over time and compare words and classifiers in the speeches.</p></div>
+					</div>
+					<div class="note-box"><p><strong>Important context:</strong> Best Actor and Best Actress categories are the groups available for comparison; they are not a complete measure of anyone's gender identity. Historical language, missing transcripts, and changes in awards culture may also affect the patterns in the data.</p></div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<div class="next-page"><div class="wrap"><a href="sentiment.html"><span><small>NEXT UP / 02</small><strong>Sentiment Analysis</strong></span><span aria-hidden="true">↗</span></a></div></div>
+</main>
+<footer class="site-footer">
+	<div class="wrap footer-inner">
+		<div><a class="footer-brand" href="index.html">AND THE OSCAR GOES TO<span>...</span></a><p>An Academy Awards speech analysis project.</p></div>
+		<div class="footer-right"><a href="index.html">Back to home ↗</a></div>
+	</div>
+	<div class="wrap footer-bottom"><span>AN ACADEMY AWARDS SPEECH STUDY</span><span>BY MIA, JACOB, CAYMAN &amp; MARY FRANCES</span></div>
+</footer>
+</body>
+</html>

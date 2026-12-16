@@ -1,15 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Explore the planned sentiment analysis of Oscar acceptance speeches."><title>Sentiment Analysis | And the Oscar Goes To...</title><link rel="stylesheet" href="styles.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A sentiment analysis of 134 Oscar acceptance speeches, exploring changes in tone, length, and award category over time."><title>Sentiment Analysis | And the Oscar Goes To...</title><link rel="stylesheet" href="styles.css"></head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="header-inner"><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="data-methods.html">Data &amp; Methods</a><a href="sentiment.html" aria-current="page">Sentiment</a><a href="classifiers.html">Words &amp; Classifiers</a><a href="findings.html">Findings</a></nav><span class="header-tag">ENGL 30873-60</span></div></header>
 <main id="main">
 <section class="page-hero"><div class="wrap page-hero-inner"><div><p class="eyebrow light"><span class="eyebrow-line"></span> 02 / THE FEELING</p><h1>Sentiment <em>Analysis.</em></h1></div><p class="page-hero-description">Looking beyond what was said to explore the tone of the words themselves.</p></div></section>
 <section class="page-content"><div class="wrap content-grid"><aside class="side-note"><span>✳</span> MIA &amp; JACOB</aside><div class="content-main">
-<div class="content-block"><p class="eyebrow">THE APPROACH</p><h2>How does a speech <em>feel?</em></h2><p>Sentiment analysis estimates the emotional tone of text. We plan to compare sentiment across the two award categories and explore whether those patterns change over time.</p><p>These scores are a starting point for interpretation, not a direct measure of how a speaker felt. Context, humor, and the language of a particular era can be difficult for a model to capture.</p></div>
-<div class="content-block"><p class="eyebrow">COMPARING THE CATEGORIES</p><h2>Sentiment by <em>award category.</em></h2><p>Once the speeches have been analyzed, this section will compare the distribution of sentiment scores for the leading actor and leading actress categories.</p><div class="status">ANALYSIS IN PROGRESS</div><div class="placeholder"><div class="placeholder-inner"><span class="placeholder-icon" aria-hidden="true">↗</span><h3>Comparison coming soon</h3><p>Our category-level visualization will appear here when the analysis is complete.</p></div></div></div>
-<div class="content-block"><p class="eyebrow">LOOKING ACROSS THE YEARS</p><h2>Sentiment <em>over time.</em></h2><p>We also plan to examine how sentiment changes across the years, keeping the number of available speeches in each period in mind.</p><div class="placeholder"><div class="placeholder-inner"><span class="placeholder-icon" aria-hidden="true">↗</span><h3>Timeline coming soon</h3><p>This space is reserved for the completed time-based analysis.</p></div></div><div class="note-box"><p><strong>Method details to come:</strong> We'll document the sentiment tool, score interpretation, and any preprocessing here after the analysis is finalized.</p></div></div>
+<div class="content-block">
+<p class="eyebrow">THE STUDY</p>
+<h2>How Oscar acceptance speeches have changed over time: <em>a sentiment analysis.</em></h2>
+<p>Award acceptance speeches are an interesting way to examine how people express emotions, gratitude, and personal experiences in front of a large audience. The Academy Awards have been around for decades, and the way winners use their time on stage has changed over the years. For this part of our analysis, we focused on the sentiment of 134 Best Actor and Best Actress acceptance speeches to see how the language used by winners has changed over time.</p>
+<p>We wanted to look at overall sentiment, speech length, the most and least positive speeches, and potential differences between male and female winners. We also wanted to see if there was a relationship between the length of a speech and its sentiment score. By using sentiment analysis, our team was able to identify several patterns that show how Oscar acceptance speeches have evolved.</p>
+</div>
+
+<div class="content-block">
+<p class="eyebrow">01 / THE TIMELINE</p>
+<h2>Sentiment <em>over time.</em></h2>
+<p>One of the main areas our team wanted to explore was how the overall sentiment of Oscar acceptance speeches has changed over time. To do this, we used the VADER sentiment analyzer to assign each speech a compound sentiment score. The score was calculated by averaging the sentiment of the individual sentences within each speech. Scores closer to 1 indicate more positive language, while scores closer to -1 indicate more negative language. This allowed us to compare the overall tone of speeches across different years.</p>
+<figure class="analysis-figure">
+<div class="analysis-figure-top"><span>FIGURE 01</span><span>134 SPEECHES · 1939–2023</span></div>
+<img src="assets/sentiment/sentiment-over-time.png" alt="Scatterplot of Oscar speech sentiment scores by year, with a ten-speech rolling average that trends downward from earlier to more recent speeches.">
+<figcaption>Each dot represents one speech. The red line shows the rolling average across ten speeches; the orange baseline marks a sentiment score of zero.</figcaption>
+</figure>
+<p>As shown in the graph above, the sentiment scores of individual speeches are plotted alongside a rolling average to help identify the overall trend. Earlier speeches, particularly those from the late 1930s through the 1950s, generally had higher sentiment scores. As the years progress, the rolling average gradually decreases. Although there are several increases throughout the timeline, the overall pattern shows that more recent speeches tend to have lower sentiment scores than speeches from earlier decades.</p>
+<p>When looking at the individual speeches, Vivien Leigh's 1939 acceptance speech had the highest sentiment score in the dataset at 0.8897.</p>
+<div class="speech-excerpts">
+<blockquote class="speech-excerpt speech-excerpt-positive">
+<div class="speech-excerpt-label"><span>THE HIGHEST SCORE</span><span>VIVIEN LEIGH · 1939</span></div>
+<p>“Ladies and gentlemen, please forgive me if my words are inadequate in thanking you for your very great kindness. If I were to mention all those who have shown me such wonderful generosity through ‘Gone with the Wind’ I should have to entertain you with an oration as long as ‘Gone with the Wind’ itself. So if I may, I should like to devote my thanks on this occasion to that composite figure of energy, courage, and very great kindness, in whom all points of ‘Gone with the Wind’ meet — Mr. David Selznick.”</p>
+<footer>Sentiment score: <strong>0.8897</strong></footer>
+</blockquote>
+<blockquote class="speech-excerpt speech-excerpt-serious">
+<div class="speech-excerpt-label"><span>THE LOWEST SCORE</span><span>JOAQUIN PHOENIX · 2019</span></div>
+<p>“God, I'm full of so much gratitude right now. And I do not feel elevated above any of my fellow nominees, or anyone in this room, because we share the same love, the love of film. And this form of expression has given me the most extraordinary life. I don't know what I'd be without it. But I think the greatest gift that it's given me, and many of us in this room, is the opportunity to use our voice for the voiceless. I've been thinking a lot about some of the distressing issues that we are facing collectively. And I think at times we feel, or were made to feel, that we champion different causes. But for me, I see commonality. I think, whether we're talking about gender inequality, or racism, or queer rights, or indigenous rights, or animal rights, we're talking about the fight against injustice. We're talking about the fight against the belief that one nation, one people, one race, one gender, or one species has the right to dominate, control and use and exploit another with impunity. I think that we've become very disconnected from the natural world. And many of us, what we're guilty of is an egocentric worldview, the belief that we're the center of the universe. We go into the natural world and we plunder it for its resources. We feel entitled to artificially inseminate a cow, and when she gives birth we steal her baby even though her cries of anguish are unmistakable. And then we take her milk that's intended for her calf and we put it in our coffee and our cereal. And I think we fear the idea of personal change because we think that we have to sacrifice something to give something up. But human beings at our best are so inventive and creative and ingenious, and I think that when we use love and compassion as our guiding principles we can create, develop and implement systems of change that are beneficial to all sentient beings and to the environment. Now I have been, I have been a scoundrel in my life. I have been selfish. I have been cruel at times, hard to work with, and ungrateful, but so many of you in this room have given me a second chance. And I think that's when we're at our best. When we support each other. Not when we cancel each other out for past mistakes, but when we help each other to grow. When we educate each other. When we guide each other toward redemption. That is the best of humanity. When he was 17, my brother wrote this lyric, he said: Run to the rescue with love and peace will follow. Thank you.”</p>
+<footer>Sentiment score: <strong>0.1401</strong></footer>
+</blockquote>
+</div>
+<p>This shows how different the tone of acceptance speeches can be depending on what the winner chooses to discuss. Some winners primarily use their time to thank the Academy, their families, and the people who helped them succeed. Others use the opportunity to discuss personal experiences or larger social issues. These different approaches can influence the overall sentiment score.</p>
+<div class="note-box"><p><strong>A note on interpretation:</strong> A lower sentiment score does not necessarily mean a speech was negative. All of the speeches in our dataset had positive average sentiment scores. Instead, lower scores indicate that speakers used more neutral or serious language rather than consistently positive words. Sentiment analysis measures the language used in a speech, but does not always capture the full meaning behind what the speaker is trying to communicate.</p></div>
+</div>
+
+<div class="content-block">
+<p class="eyebrow">02 / SPEECH LENGTH</p>
+<h2>How speech length <em>has changed.</em></h2>
+<p>Another area our team examined was how the length of acceptance speeches has changed over time. We measured the number of words in each speech and compared the results across the timeline of the Academy Awards. The graph below shows the word count of individual speeches, along with a rolling average to make the overall changes easier to identify.</p>
+<figure class="analysis-figure">
+<div class="analysis-figure-top"><span>FIGURE 02</span><span>WORDS PER SPEECH · ROLLING AVERAGE</span></div>
+<img src="assets/sentiment/speech-length-over-time.png" alt="Scatterplot of Oscar acceptance speech word counts by year, with a ten-speech rolling average that rises over time.">
+<figcaption>Each dot represents one speech. The red line shows the rolling average across ten speeches.</figcaption>
+</figure>
+<p>As shown in the graph, earlier speeches were generally much shorter, with some containing fewer than 100 words. However, beginning around the late 1970s and continuing into the 1990s and 2000s, speeches became noticeably longer. The rolling average increases throughout the timeline, eventually reaching approximately 300 words in the 2000s and remaining relatively high through the most recent decades. There are also several individual speeches that exceed 400 or even 500 words.</p>
+<p>This increase could be connected to how the Oscars have evolved as a televised event. Winners may have more people to acknowledge, more personal stories to share, or more issues they want to bring attention to. Acceptance speeches have also become opportunities for celebrities to communicate messages to a large audience rather than simply thank the people who helped them win. The longer speeches allow winners to share more about their careers, families, personal experiences, and beliefs. While the word count alone cannot explain why speeches have become longer, it does show a noticeable change in how winners use their time on stage.</p>
+</div>
+
+<div class="content-block">
+<p class="eyebrow">03 / SPEECH LENGTH &amp; TONE</p>
+<h2>Connecting speech length <em>and sentiment.</em></h2>
+<p>After looking at the changes in speech length and sentiment separately, our team wanted to see if there was a relationship between the two variables. Since the earlier graphs showed that speeches have generally become longer while sentiment has decreased, we wanted to determine whether longer speeches also tended to have lower sentiment scores.</p>
+<figure class="analysis-figure">
+<div class="analysis-figure-top"><span>FIGURE 03</span><span>WORD COUNT × SENTIMENT SCORE</span></div>
+<img src="assets/sentiment/speech-length-and-sentiment.png" alt="Scatterplot comparing speech word count with sentiment score. A downward-sloping trend line indicates a negative relationship.">
+<figcaption>Each dot represents one speech. The red line is the linear trend; the reported Pearson correlation is −0.3419.</figcaption>
+</figure>
+<p>The scatterplot above compares the number of words in each speech with its corresponding sentiment score. The downward trend line shows a negative relationship between the two variables. To measure this relationship, we calculated the Pearson correlation coefficient. The result was -0.3419, with a p-value of 0.0000528. Since the p-value is below 0.05, the relationship is statistically significant.</p>
+<p>This means that there is evidence of a relationship between speech length and sentiment within our dataset. As speech length increases, sentiment scores tend to decrease. One possible explanation is that shorter speeches often focus on traditional expressions of gratitude and excitement. A longer speech gives the winner more opportunities to discuss personal experiences, challenges, and serious topics that may use less positive language. This could help explain why longer speeches tend to have lower average sentiment scores.</p>
+<p>Joaquin Phoenix's 2019 acceptance speech is one example of this pattern. His speech contained 28 sentences and received the lowest sentiment score in the dataset. However, this does not mean that every long speech is less positive. The scatterplot shows variation between individual speeches, with some longer speeches still receiving relatively high sentiment scores. The correlation identifies a general relationship between the two variables, rather than a rule that applies to every winner.</p>
+</div>
+
+<div class="content-block">
+<p class="eyebrow">04 / A DECADE-BY-DECADE VIEW</p>
+<h2>Speech length and sentiment <em>by decade.</em></h2>
+<p>To further examine the two main trends, our team created a graph comparing the average speech length and average sentiment by decade. This allowed us to look at both variables across the same time periods and see how they changed in relation to one another.</p>
+<figure class="analysis-figure">
+<div class="analysis-figure-top"><span>FIGURE 04</span><span>DECADE AVERAGES · TWO SCALES</span></div>
+<img src="assets/sentiment/decade-comparison.png" alt="Dual-axis line chart comparing average speech length and average sentiment by decade. Average speech length generally rises while average sentiment declines.">
+<figcaption>Average word count is shown on the left axis; average sentiment is shown on the right axis. The two measures use separate scales.</figcaption>
+</figure>
+<p>The graph shows a noticeable change beginning around the 1970s and 1980s. Average speech length increases considerably, eventually reaching over 300 words in the 2000s. At the same time, average sentiment generally moves downward. The 1930s had the highest average sentiment, while the 2010s and 2020s had some of the lowest averages.</p>
+<p>This visual helps connect the earlier findings because it shows that the increase in speech length and the decrease in sentiment are happening during similar periods. It also demonstrates that these changes did not happen all at once. There are fluctuations between decades, but the overall pattern is noticeable. Together, these results suggest that Oscar acceptance speeches have gradually shifted from shorter expressions of gratitude toward longer and more personal speeches. It is important to note that the graph uses separate scales for word count and sentiment, so the values are not directly comparable. Instead, the graph is intended to show how each measurement changes over time.</p>
+</div>
+
+<div class="content-block">
+<p class="eyebrow">05 / CATEGORY COMPARISON</p>
+<h2>Male vs. female <em>acceptance speeches.</em></h2>
+<p>Another area our team wanted to explore was whether there were differences in sentiment between male and female award winners. Since our dataset contained 67 Best Actor speeches and 67 Best Actress speeches, we were able to compare the two groups using both average sentiment scores and speech length.</p>
+<figure class="analysis-figure">
+<div class="analysis-figure-top"><span>FIGURE 05</span><span>134 SPEECHES · 67 PER CATEGORY</span></div>
+<img src="assets/sentiment/speech-length-by-gender.png" alt="Scatterplot comparing word count and sentiment score for Best Actor winners in blue and Best Actress winners in orange.">
+<figcaption>Each dot represents one speech. Blue marks Best Actor winners and orange marks Best Actress winners.</figcaption>
+</figure>
+<p>The scatterplot above compares the length and sentiment of speeches by gender. Female winners had a slightly higher average sentiment score of 0.4011, compared to 0.3873 for male winners. The median scores followed the same pattern, with women at 0.3815 and men at 0.3679.</p>
+<p>There was also a small difference in speech length. Female winners averaged approximately 217 words per speech, while male winners averaged approximately 212 words. This suggests that female winners in our dataset gave slightly longer speeches and used slightly more positive language on average.</p>
+<p>To determine whether the difference in sentiment between the two groups was statistically significant, we also conducted an independent samples t-test. The test produced a p-value of 0.5803, which is much higher than the commonly used significance threshold of 0.05. This means there is not enough evidence to conclude that male and female winners have meaningfully different sentiment scores. Although women had slightly higher averages, the difference could simply be due to normal variation between individual speeches.</p>
+<p>These findings are interesting when compared with the other word analysis completed by our team. While there are small differences in average sentiment and speech length, the statistical test suggests that gender alone does not explain a meaningful difference in the overall sentiment of acceptance speeches. More context and additional analysis would be needed to understand the reasons behind the differences in language used by male and female winners.</p>
+</div>
+
+<div class="content-block">
+<p class="eyebrow">WHAT WE FOUND</p>
+<h2>Conclusion.</h2>
+<p>Overall, our analysis shows that Oscar acceptance speeches have changed in both length and language over time. One of the biggest findings was the relationship between speech length and sentiment. Speeches have generally become longer, while their average sentiment has decreased. The negative correlation between these variables was statistically significant, suggesting that longer speeches tend to contain less consistently positive language.</p>
+<p>The gender comparison also showed that there was very little difference between male and female winners when it came to sentiment. Although women had slightly higher average scores, the difference was not statistically significant. This suggests that the overall sentiment of speeches is relatively similar between the two groups in our dataset.</p>
+<p>There are some limitations to consider when interpreting these findings. Sentiment analysis measures the emotional tone of words, but it does not always understand context, sarcasm, humor, or the deeper meaning behind a statement. A speech discussing a serious topic might receive a lower score even if the speaker is trying to communicate something meaningful or inspiring. Because of this, the sentiment scores should be viewed as a way to identify general patterns in the language rather than a complete measurement of how a speech made its audience feel.</p>
+<p>Ultimately, the most interesting takeaway from this part of our analysis is that Oscar acceptance speeches have become longer while their average sentiment has generally decreased. This suggests that acceptance speeches are about more than just celebrating a win. Over time, they have developed into opportunities for winners to tell stories, share their perspectives, and communicate messages that extend beyond the awards themselves.</p>
+</div>
 </div></div></section><div class="next-page"><div class="wrap"><a href="classifiers.html"><span><small>NEXT UP / 03</small><strong>Classifiers &amp; Word Frequency</strong></span><span aria-hidden="true">↗</span></a></div></div>
 </main><footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="index.html">AND THE OSCAR GOES TO<span>...</span></a><p>An Academy Awards speech analysis project.</p></div><div class="footer-right"><a href="index.html">Back to home ↗</a></div></div><div class="wrap footer-bottom"><span>AN ACADEMY AWARDS SPEECH STUDY</span><span>BY MIA, JACOB, CAYMAN &amp; MARY FRANCES</span></div></footer>
 </body></html>
